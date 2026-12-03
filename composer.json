@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/owenhancedselection",
+    "description": "OWEnhancedSelection extension for Exponential",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/OWEnhancedSelection",
+    "authors": [
+        {
+            "name": "Open-Wide",
+            "homepage": "https://github.com/Open-Wide",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/OWEnhancedSelection/issues",
+        "source": "https://github.com/se7enxweb/OWEnhancedSelection"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "deprecated" },
+        "installer-name": "OWEnhancedSelection",
+        "exponential-extension-name": "OWEnhancedSelection",
+        "ezpublish-legacy-extension-name": "OWEnhancedSelection"
+    }
+}
